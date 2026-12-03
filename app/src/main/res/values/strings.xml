@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Blur Clock</string>
+    <string name="widget_desc">Горизонтальный виджет времени</string>
+    <string name="hint">Долгий тап по рабочему столу → Виджеты → Blur Clock</string>
+</resources>
