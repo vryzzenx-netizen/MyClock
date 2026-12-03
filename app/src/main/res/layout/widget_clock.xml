@@ -25,11 +25,12 @@
             android:shadowDy="2"
             android:shadowRadius="6" />
 
-        <View
+        <ImageView
             android:layout_width="2dp"
             android:layout_height="48dp"
             android:layout_marginHorizontal="18dp"
-            android:background="@drawable/divider" />
+            android:background="@drawable/divider"
+            android:contentDescription="@null" />
 
         <LinearLayout
             android:layout_width="wrap_content"
