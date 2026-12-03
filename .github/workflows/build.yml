@@ -9,6 +9,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Download Montserrat font
+        run: |
+          mkdir -p app/src/main/res/font
+          curl -fL -o app/src/main/res/font/montserrat.ttf \
+            "https://github.com/google/fonts/raw/main/ofl/montserrat/Montserrat%5Bwght%5D.ttf"
+
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
